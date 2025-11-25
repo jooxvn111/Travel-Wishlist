@@ -1,0 +1,16 @@
+// prisma/schema.prisma
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+model Trip {
+  id          Int      @id @default(autoincrement())
+  countryName String
+  notes       String
+  budget      Int
+  createdAt   DateTime @default(now())
+}

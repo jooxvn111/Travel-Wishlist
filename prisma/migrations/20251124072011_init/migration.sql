@@ -1,0 +1,8 @@
+-- CreateTable
+CREATE TABLE "Trip" (
+    "id" INTEGER NOT NULL PRIMARY KEY AUTOINCREMENT,
+    "countryName" TEXT NOT NULL,
+    "notes" TEXT NOT NULL,
+    "budget" INTEGER NOT NULL,
+    "createdAt" DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP
+);
